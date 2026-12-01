@@ -1,4 +1,4 @@
 [submodule "csrc/hytlass"]
 	path = csrc/hytlass
-	url = git@github.com:benyuereal/hytlass.git
+	url = https://github.com/HYGON-AI/hytlass.git
 	branch = release
